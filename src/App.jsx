@@ -1,9 +1,16 @@
- import { BrowserRouter } from "react-router-dom";
- 
- function App() {
+import { Route, Routes } from "react-router-dom";
+import Header from "./components/shared/Header";
+import Home from "./pages/Home";
+import CreateTrip from "./pages/createTrip";
+
+function App() {
   return (
     <>
-     app
+      <Header></Header>
+      <Routes>
+        <Route path="/" element={<Home></Home>}></Route>
+        <Route path="/create-trip" element={<CreateTrip></CreateTrip>}></Route>
+      </Routes>
     </>
   );
 }
